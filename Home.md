@@ -1,3 +1,5 @@
+LET'S WRITE STUFF IN THIS WIKI & work on code here: [github.com/labims](https://github.com/labims)
+<hr />
 <h1>Way Out is a section for the conception of ideas that allows for unstructured activity.</h1>
 <h2>Fun frames of mind can often lead to way out thoughts, that are not restricted by obeyance to norms, some of which eventually travel through reality. This approach allows for the exploration of the remotely conceivable, and distantly possible, without imposing the restriction of yet also checking for the actually probable.</h2>
 <h3>Even an experienced mountain climber can get to the top of the highest peak, and know that unless the clouds come down then a different method will need to be employed to reach the clouds. Success in the present may or may not be a determinant of success or even survival in the future.</h3>
